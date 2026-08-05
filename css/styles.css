@@ -1,0 +1,266 @@
+/* F1-inspired site colors and shared styles */
+:root {
+    --f1-red: #e10600;
+    --f1-black: #15151e;
+    --f1-dark-gray: #38383f;
+    --f1-light-gray: #f4f4f4;
+    --f1-white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--f1-black);
+    background-color: var(--f1-light-gray);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 800;
+}
+
+h1 {
+    margin: 32px 16px;
+    color: var(--f1-black);
+    font-size: 2.5rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+a {
+    color: var(--f1-red);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--f1-black);
+    text-decoration: underline;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    gap: 24px;
+    padding: 14px 24px;
+    border-bottom: 4px solid var(--f1-red);
+    background-color: var(--f1-black);
+}
+
+nav a {
+    color: var(--f1-white);
+}
+
+nav a:hover {
+    color: var(--f1-red);
+}
+
+/* Two drivers per row on tablet and desktop screens. */
+.drivers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    width: min(1100px, 100%);
+    margin: 0 auto;
+    padding: 0 24px 40px;
+}
+
+.driver-card {
+    --team-color: var(--f1-red);
+    --team-dark: var(--f1-black);
+
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    padding: 20px;
+    border: 2px solid var(--team-color);
+    border-top-width: 8px;
+    border-radius: 0 0 14px 14px;
+    color: var(--f1-black);
+    background-color: var(--f1-white);
+    box-shadow: 0 6px 18px rgb(21 21 30 / 12%);
+    text-align: center;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.driver-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 26px rgb(21 21 30 / 22%);
+}
+
+.driver-card h3 {
+    margin: 0 0 12px;
+    color: var(--team-dark);
+    font-size: 1.6rem;
+}
+
+.driver-card p {
+    margin: 16px 0 0;
+    color: var(--f1-dark-gray);
+    font-weight: 700;
+}
+
+
+#driver-list {
+    position: sticky;
+    bottom: 5%;
+    left: 80%;
+    z-index: -1;
+
+}
+
+.driver-photo {
+    display: block;
+    width: 100%;
+    height: 280px;
+    border-bottom: 4px solid var(--team-color);
+    margin: 0 auto;
+    background-color: #eeeeef;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* Mercedes */
+#george-russell,
+#kimi-antonelli {
+    --team-color: #27f4d2;
+    --team-dark: #067e6a;
+}
+
+/* Ferrari */
+#charles-leclerc,
+#lewis-hamilton {
+    --team-color: #e8002d;
+    --team-dark: #5c0012;
+}
+
+/* McLaren */
+#lando-norris,
+#oscar-piastri {
+    --team-color: #ff8000;
+    --team-dark: #804000;
+}
+
+/* Red Bull Racing */
+#max-verstappen,
+#isack-hadjar {
+    --team-color: #3671c6;
+    --team-dark: #142948;
+}
+
+/* Racing Bulls */
+#liam-lawson,
+#arvid-lindblad {
+    --team-color: #6692ff;
+    --team-dark: #0038c2;
+}
+
+/* Alpine */
+#pierre-gasly,
+#franco-colapinto {
+    --team-color: #00a1e8;
+    --team-dark: #004e70;
+}
+
+/* Haas */
+#esteban-ocon,
+#oliver-bearman {
+    --team-color: #dee1e2;
+    --team-dark: #58585b;
+}
+
+/* Audi */
+#nico-hulkenberg,
+#gabriel-bortoleto {
+    --team-color: #ff2d00;
+    --team-dark: #751500;
+}
+
+/* Williams */
+#carlos-sainz,
+#alexander-albon {
+    --team-color: #1868db;
+    --team-dark: #082145;
+}
+
+/* Aston Martin */
+#fernando-alonso,
+#lance-stroll {
+    --team-color: #229971;
+    --team-dark: #0f4331;
+}
+
+/* Cadillac */
+#sergio-perez,
+#valtteri-bottas {
+    --team-color: #aaaaad;
+    --team-dark: #58585b;
+}
+
+.biographies-page > p {
+    margin: 0;
+    padding: 20px 24px;
+    text-align: center;
+}
+
+footer {
+    padding: 20px 24px;
+    color: var(--f1-white);
+    background-color: var(--f1-black);
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Home-page hero */
+.hero {
+    min-height: 400px;
+    padding: 40px;
+    color: var(--f1-white);
+    background-color: var(--f1-black);
+    background-image:
+        linear-gradient(90deg, rgb(21 21 30 / 95%), rgb(21 21 30 / 30%)),
+        url("../images/race-car-hero.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+
+.hero h1 {
+    margin: 0 0 16px;
+    color: var(--f1-white);
+    text-align: left;
+}
+
+/* One driver per row on narrow phone screens. */
+@media (max-width: 700px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .drivers-grid {
+        grid-template-columns: 1fr;
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .driver-photo {
+        height: 240px;
+    }
+}
+}
